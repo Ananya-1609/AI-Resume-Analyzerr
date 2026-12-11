@@ -64,20 +64,6 @@ streamlit run App.py
 - Support placement preparation.
 - Provide resume insights through data analytics.
 
-## Screenshots
-
-### Resume Analysis
-
-![Resume Analysis](screenshots/user/2-analysis.jpg)
-
-### Skill Recommendations
-
-![Recommendations](screenshots/user/3-recom.png)
-
-### Admin Dashboard
-
-![Dashboard](screenshots/admin/2-user-data.png)
-
 ## Future Enhancements
 
 - ATS compatibility analysis
